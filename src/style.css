@@ -1,0 +1,28 @@
+:root {
+  --color-background: #29221E;
+  --color-gold: #C6A46A;
+  --color-ivory: #E9DFCE;
+  --color-bronze: #786052;
+  --color-panel: #382E28;
+  --color-border: #8D7555;
+  --color-text: #29221E;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-ivory);
+}
